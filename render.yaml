@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: student-management-system
+    runtime: docker
+    plan: free
+    rootDir: Experiment-12-MERN-Student-System
+    envVars:
+      - key: MONGO_URI
+        sync: false
